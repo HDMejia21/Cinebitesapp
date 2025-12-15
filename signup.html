@@ -1,0 +1,400 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cinebites</title>
+
+  <!-- Framework7 -->
+  <link href="css/framework7.bundle.min.css" rel="stylesheet">
+  <link href="css/miestilo.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+
+<body>
+	<div id="app">
+
+		<!-- PANEL IZQUIERDO -->
+		<section class="panel panel-left panel-cover">
+			<div class="block-title">
+				<h3 style="color: blue;">Menu</h3>
+			</div>
+			<div class="block">
+				<div class="list links-list">
+					<ul>
+						<li><a href="/home/">Inicio</a></li>
+						<li><a href="#">Destinos</a></li>
+						<li><a href="/signup/">Sign Up</a></li>
+					</ul>
+				</div>
+			</div>
+		</section>
+
+		<!-- VIEW PRINCIPAL -->
+		<div class="view view-main view-init">
+
+			<!-- HOME PAGE -->
+			<section data-name="home" class="page">
+				<!-- Top Navbar -->
+				<nav class="navbar">
+					<div class="navbar-bg"></div>
+					<div class="navbar-inner">
+						<div class="left">
+							<a href="#" class="link panel-open" data-panel="left">
+								<i class="material-icons">menu</i>
+							</a>
+						</div>
+						<div class="title">Zanate Airlines</div>
+						<div class="right">
+							<i class="material-icons" style="color: blue; margin-right: 5px;">info</i>
+						</div>
+					</div>
+				</nav>
+
+				<section class="page-content" style="background-color: whitesmoke;">
+
+					<div class="card">
+						<div class="card-content card-content-padding">
+							Esta App podras encontrar los mejores viajes de todo el mundo!
+						</div>
+					</div>
+
+					<div class="block-title block-title-medium">Puedes elegir los siguientes viajes</div>
+
+					<div class="card demo-card-header-pic">
+						<div style="background-image:url(img/paris.jpg)" class="card-header align-items-flex-end">Paris
+						</div>
+						<div class="card-content card-content-padding">
+							<p class="date">Posted on Noviembre 21, 2025</p>
+							<p>Puedes viajar al norte de Francia y conocer PARIS </p>
+						</div>
+						<div class="card-footer">
+							<a href="#" class="link">Like</a>
+							<a href="/paris/" class="link">Ver mas informacion</a>
+						</div>
+					</div>
+
+					<div class="card demo-card-header-pic">
+						<div style="background-image:url(img/grecia.jpg)" class="card-header align-items-flex-end">Grecia
+						</div>
+						<div class="card-content card-content-padding">
+							<p class="date">Posted on Noviembre 21, 2025</p>
+							<p>Turismo en Grecia, la cuna de la civilización occidental </p>
+						</div>
+						<div class="card-footer">
+							<a href="#" class="link">Like</a>
+							<a href="#" class="link">Ver mas informacion</a>
+						</div>
+					</div>
+
+					<div class="block-title">
+						<h3>Tipos de Viaje</h3>
+					</div>
+
+					<div class="block">
+						<div class="list links-list">
+							<ul>
+								<li><a href="#">Platinum</a></li>
+								<li><a href="#">Oro</a></li>
+								<li><a href="#">Mochilero</a></li>
+							</ul>
+						</div>
+
+						<div class="list">
+							<ul>
+								<li>
+									<div class="item-content">
+										<div class="item-media">
+											<i class="material-icons">star_rate</i>
+											<i class="material-icons">star_rate</i>
+											<i class="material-icons">star_rate</i>
+										</div>
+										<div class="item-inner">
+											<div class="item-title">Platinum</div>
+											<div class="item-after">5 Disponibles</div>
+										</div>
+									</div>
+								</li>
+								<li>
+									<div class="item-content">
+										<div class="item-media">
+											<i class="material-icons">star_rate</i>
+											<i class="material-icons">star_rate</i>
+										</div>
+										<div class="item-inner">
+											<div class="item-title">Oro</div>
+											<div class="item-after"><span class="badge">5 disponibles</span></div>
+										</div>
+									</div>
+								</li>
+								<li>
+									<div class="item-content">
+										<div class="item-media"><i class="material-icons">star_rate</i></div>
+										<div class="item-inner">
+											<div class="item-title">Mochilero</div>
+											<div class="item-after"><span class="badge">No disponible</span></div>
+										</div>
+									</div>
+								</li>
+							</ul>
+						</div>
+					</div>
+
+					<div class="block-title">
+						Lista de viajes disponible
+					</div>
+
+					<div class="block">
+						<div class="list accordion-list">
+							<ul>
+								<li class="accordion-item">
+									<a href="" class="item-link item-content">
+										<div class="item-inner">
+											<div class="item-title">Paris</div>
+										</div>
+									</a>
+									<div class="accordion-item-content">
+										<div class="block">
+											Puedes viajar al norte de Francia y conocer PARIS
+										</div>
+									</div>
+								</li>
+
+								<li class="accordion-item">
+									<a href="" class="item-link item-content">
+										<div class="item-inner">
+											<div class="item-title">Grecia</div>
+										</div>
+									</a>
+									<div class="accordion-item-content">
+										<div class="block">
+											Turismo en Grecia, la cuna de la civilización occidental
+										</div>
+									</div>
+								</li>
+
+								<li class="accordion-item">
+									<a href="" class="item-link item-content">
+										<div class="item-inner">
+											<div class="item-title">Item 3</div>
+										</div>
+									</a>
+									<div class="accordion-item-content">
+										<div class="block">Item 3 content ...</div>
+									</div>
+								</li>
+							</ul>
+						</div>
+					</div>
+
+					<br><br>
+				</section>
+			</section>
+			<!-- /HOME PAGE -->
+
+
+			<!-- SIGNUP PAGE (NUEVA) -->
+			<section data-name="signup" class="page signup-page">
+				<nav class="navbar signup-navbar">
+					<div class="navbar-bg"></div>
+					<div class="navbar-inner">
+						<div class="left">
+							<a href="#" class="link back">
+								<i class="material-icons">close</i>
+							</a>
+						</div>
+						<div class="title">Sign Up</div>
+						<div class="right">
+							<a href="/login/" class="link">Login</a>
+						</div>
+					</div>
+				</nav>
+
+				<section class="page-content">
+					<div class="block signup-wrapper">
+
+						<div class="list no-hairlines-md signup-list">
+							<ul>
+								<li>
+									<div class="item-content item-input">
+										<div class="item-inner">
+											<div class="item-input-wrap">
+												<input type="text" placeholder="Name" />
+											</div>
+										</div>
+									</div>
+								</li>
+
+								<li>
+									<div class="item-content item-input">
+										<div class="item-inner">
+											<div class="item-input-wrap">
+												<input type="email" placeholder="Email" />
+											</div>
+										</div>
+									</div>
+								</li>
+
+								<li>
+									<div class="item-content item-input">
+										<div class="item-inner">
+											<div class="item-input-wrap">
+												<input id="pw" type="password" placeholder="Password" />
+											</div>
+											<div class="item-after">
+												<span class="signup-show" id="togglePw">Show</span>
+											</div>
+										</div>
+									</div>
+								</li>
+							</ul>
+						</div>
+
+						<label class="signup-newsletter">
+							<input type="checkbox" />
+							<span>I would like to receive your newsletter and other promotional information.</span>
+						</label>
+
+						<a href="#" class="button button-fill signup-btn">Sign Up</a>
+
+						<a href="#" class="signup-forgot">Forgot your password?</a>
+
+					</div>
+				</section>
+			</section>
+			<!-- /SIGNUP PAGE -->
+
+
+			<section data-name="menu" class="page menu-page">
+
+  <!-- NAVBAR -->
+  <nav class="navbar menu-navbar">
+    <div class="navbar-bg"></div>
+    <div class="navbar-inner">
+      <div class="left">
+        <a href="#" class="link back menu-back">Back</a>
+      </div>
+      <div class="title">Menú</div>
+      <div class="right"></div>
+    </div>
+  </nav>
+
+  <!-- CONTENT -->
+  <section class="page-content">
+
+    <!-- SEARCH -->
+    <div class="block menu-top">
+      <div class="list no-hairlines-md menu-search">
+        <ul>
+          <li>
+            <div class="item-content item-input">
+              <div class="item-inner">
+                <div class="item-input-wrap">
+                  <input type="text" placeholder="Search" />
+                </div>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- RATATOUILLE -->
+    <div class="block menu-section">
+      <h3 class="menu-title">Ratatouille</h3>
+
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-img"></div>
+          <div class="menu-name">Item #1 Name Goes Here</div>
+          <div class="menu-price">$19.99</div>
+        </div>
+
+        <div class="menu-item">
+          <div class="menu-img"></div>
+          <div class="menu-name">Item #1 Name Goes Here</div>
+          <div class="menu-price">$19.99</div>
+        </div>
+
+        <div class="menu-item">
+          <div class="menu-img"></div>
+          <div class="menu-name">Item #1 Name Goes Here</div>
+          <div class="menu-price">$19.99</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SHREK -->
+    <div class="block menu-section">
+      <h3 class="menu-title">Shrek</h3>
+
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-img"></div>
+          <div class="menu-name">Item #1 Name Goes Here</div>
+          <div class="menu-price">$19.99</div>
+        </div>
+
+        <div class="menu-item">
+          <div class="menu-img"></div>
+          <div class="menu-name">Item #1 Name Goes Here</div>
+          <div class="menu-price">$19.99</div>
+        </div>
+
+        <div class="menu-item">
+          <div class="menu-img"></div>
+          <div class="menu-name">Item #1 Name Goes Here</div>
+          <div class="menu-price">$19.99</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRINCESA Y EL SAPO -->
+    <div class="block menu-section">
+      <h3 class="menu-title">La Princesa y el Sapo</h3>
+
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-img"></div>
+          <div class="menu-name">Item #1 Name Goes Here</div>
+          <div class="menu-price">$19.99</div>
+        </div>
+
+        <div class="menu-item">
+          <div class="menu-img"></div>
+          <div class="menu-name">Item #1 Name Goes Here</div>
+          <div class="menu-price">$19.99</div>
+        </div>
+
+        <div class="menu-item">
+          <div class="menu-img"></div>
+          <div class="menu-name">Item #1 Name Goes Here</div>
+          <div class="menu-price">$19.99</div>
+        </div>
+      </div>
+    </div>
+
+    
+  </section>
+
+  <!-- TOOLBAR -->
+  <div class="toolbar toolbar-bottom cine-toolbar">
+    <div class="toolbar-inner">
+      <a href="/home/" class="link"><i class="material-icons">home</i></a>
+      <a href="/cartelera/" class="link"><i class="material-icons">movie</i></a>
+      <a href="/menu/" class="link"><i class="material-icons">restaurant</i></a>
+       <a href="/signup/" class="link"><i class="material-icons">person</i></a>
+    </div>
+  </div>
+
+</section>
+
+
+		</div><!--/view -->
+	</div><!--/app -->
+
+	<script src="js/framework7.bundle.min.js"></script>
+	<script src="js/app.js"></script>
+</body>
+
+</html>
